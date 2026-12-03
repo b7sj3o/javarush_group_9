@@ -1,0 +1,25 @@
+{
+  "modules": {
+    "1": {
+      "projects": [
+        {
+          "slug": "telegram-gpt-bot",
+          "title": "Telegram-бот з ChatGPT «Розумник»",
+          "page": "module1-telegram-gpt-bot.html"
+        }
+      ]
+    },
+    "2": {
+      "projects": []
+    },
+    "3": {
+      "projects": []
+    },
+    "4": {
+      "projects": []
+    },
+    "5": {
+      "projects": []
+    }
+  }
+}
