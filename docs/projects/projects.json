@@ -1,25 +1,24 @@
 {
   "modules": {
     "1": {
-      "projects": [
-        {
-          "slug": "telegram-gpt-bot",
-          "title": "Telegram-бот з ChatGPT «Розумник»",
-          "page": "module1-telegram-gpt-bot.html"
-        }
-      ]
+      "project": "Telegram-бот з ChatGPT «Розумник»",
+      "extras": 3
     },
     "2": {
-      "projects": []
+      "project": "Сервер зображень",
+      "extras": 0
     },
     "3": {
-      "projects": []
+      "project": "Інтернет-магазин на Django/DRF",
+      "extras": 0
     },
     "4": {
-      "projects": []
+      "project": "AI-генератор постів для Telegram",
+      "extras": 0
     },
     "5": {
-      "projects": []
+      "project": null,
+      "extras": 0
     }
   }
 }
